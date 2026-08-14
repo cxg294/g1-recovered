@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表情盲盒抽奖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    window.inject = function(_mortonH5) {
+        window.mortonH5 = _mortonH5
+    }
+</script>
+<body>
+    <div class="container">
+        <!-- 顶部空白区域 -->
+        <div class="top-section">
+            <div class="blank-area-container">
+                <div class="blank-area left"></div>
+                <div class="blank-area right"></div>
+            </div>
+        </div>
+
+        <!-- 提示文案区域 -->
+        <div class="instruction-section">
+            <div class="instruction-item">
+                <span class="instruction-number">①</span>
+                <span class="instruction-text">说姓名 爱好</span>
+            </div>
+            <div class="instruction-item">
+                <span class="instruction-number">②</span>
+                <span class="instruction-text">模仿动作</span>
+            </div>
+        </div>
+
+        <!-- 抽选按钮 -->
+        <div class="draw-button-container">
+            <button class="draw-button" id="drawButton">开始抽选</button>
+            <button class="reset-button" id="resetButton" title="重置">&#8635;</button>
+        </div>
+
+        <!-- 卡片区域 -->
+        <div class="cards-section">
+            <div class="cards-grid" id="cardsGrid">
+                <!-- 12张卡片将通过JS动态生成 -->
+            </div>
+            <!-- 结果弹窗 -->
+            <div class="result-popup" id="resultPopup">
+                <div class="result-popup-content">
+                    <div class="result-emoji" id="resultEmoji"></div>
+                    <button class="popup-ok-button" id="popupOkButton">OK</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="compatibility-check.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
